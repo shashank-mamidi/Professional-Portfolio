@@ -20,6 +20,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
@@ -39,6 +40,27 @@ a {
 
 button {
   font-family: inherit;
+}
+
+/* Keyboard navigation */
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 4%;
+  z-index: 1001;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--surface);
+  transform: translateY(calc(-100% - 16px));
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
 }
 
 /* Header */
@@ -128,7 +150,7 @@ button {
 .artifact-overview-card p,
 .artifact-info-card p,
 .timeline-card p,
-.about-text p,
+.about-text,
 .takeaways-card,
 .comparison-table td {
   color: var(--muted);
@@ -184,13 +206,12 @@ button {
 /* Main Hero */
 .hero {
   width: min(1160px, 92%);
-  min-height: calc(100vh - 76px);
   margin: auto;
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.9fr);
-  gap: 54px;
-  align-items: center;
-  padding: 76px 0;
+  padding: clamp(64px, 9vw, 112px) 0 clamp(38px, 6vw, 64px);
+}
+
+.hero + .section {
+  padding-top: 24px;
 }
 
 .hero h1 {
@@ -200,37 +221,19 @@ button {
   line-height: 0.98;
 }
 
-.hero h2 {
-  max-width: 850px;
-  margin-bottom: 24px;
+.hero-role {
+  margin-bottom: 16px;
+  font-weight: 700;
   color: var(--primary);
   font-size: clamp(1.15rem, 2.3vw, 1.7rem);
 }
 
 .hero-description {
-  max-width: 760px;
+  max-width: 58ch;
   color: var(--muted);
   font-size: 1.08rem;
 }
 
-.hero-panel {
-  position: relative;
-  overflow: hidden;
-  padding: 34px;
-  border: 1px solid var(--border);
-  border-radius: 28px;
-  background: linear-gradient(145deg, var(--surface), var(--surface-soft));
-  box-shadow: var(--shadow);
-}
-
-.panel-title {
-  position: relative;
-  margin-bottom: 22px;
-  color: var(--accent);
-  font-weight: 900;
-}
-
-.chip-grid,
 .tools-wrapper,
 .simple-tools-list {
   display: flex;
@@ -238,7 +241,6 @@ button {
   gap: 14px;
 }
 
-.chip-grid span,
 .tools-wrapper span,
 .simple-tools-list span {
   padding: 10px 14px;
@@ -250,7 +252,6 @@ button {
 }
 
 /* Cards */
-.summary-card,
 .expertise-card,
 .project-card,
 .artifact-card,
@@ -264,29 +265,8 @@ button {
   box-shadow: var(--shadow);
 }
 
-.summary-card {
-  padding: 32px;
-  border-radius: 24px;
-}
-
-.summary-card h3 {
-  margin-bottom: 12px;
-  color: var(--primary);
-}
-
-.summary-card p,
-.summary-card li {
-  color: var(--muted);
-}
-
-.about-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.75fr);
-  gap: 42px;
-}
-
-.about-text p {
-  margin-bottom: 18px;
+.about-text {
+  max-width: 70ch;
 }
 
 .expertise-grid,
@@ -326,7 +306,9 @@ button {
 }
 
 .project-card h3 {
+  margin-bottom: 12px;
   color: var(--text);
+  line-height: 1.3;
 }
 
 .project-card p,
@@ -345,23 +327,8 @@ button {
   margin-bottom: 10px;
 }
 
-.project-top {
-  display: flex;
-  gap: 14px;
-  align-items: flex-start;
-  justify-content: space-between;
-  margin-bottom: 16px;
-}
-
-.project-top span {
-  padding: 6px 10px;
-  border: 1px solid rgba(56, 189, 248, 0.28);
-  border-radius: 999px;
-  background: rgba(56, 189, 248, 0.12);
-  color: var(--primary);
-  font-size: 0.75rem;
-  font-weight: 900;
-  white-space: nowrap;
+.project-card ul {
+  margin-top: 14px;
 }
 
 /* Artifacts Listing */
@@ -693,11 +660,24 @@ footer {
 
 /* Responsive */
 @media (max-width: 980px) {
-  .menu-toggle {
+  .menu-toggle[aria-expanded] {
     display: block;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .nav-container:has(.menu-toggle:not([aria-expanded])) {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
   }
 
   .nav-links {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  .menu-toggle[aria-expanded] + .nav-links {
     position: absolute;
     top: 76px;
     right: 4%;
@@ -712,12 +692,10 @@ footer {
     box-shadow: var(--shadow);
   }
 
-  .nav-links.active {
+  .menu-toggle[aria-expanded="true"] + .nav-links {
     display: flex;
   }
 
-  .hero,
-  .about-layout,
   .projects-grid,
   .expertise-grid,
   .artifacts-grid,
@@ -764,10 +742,6 @@ footer {
     padding: 58px 0;
   }
 
-  .hero {
-    padding: 58px 0;
-  }
-
   .hero h1 {
     font-size: 2.7rem;
   }
@@ -794,10 +768,6 @@ footer {
 
   .pipeline-step {
     min-height: auto;
-  }
-
-  .project-top {
-    flex-direction: column;
   }
 
   .comparison-table {
@@ -1085,5 +1055,19 @@ footer {
   .artifact-card .artifact-button {
     white-space: normal;
     text-align: center;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
   }
 }

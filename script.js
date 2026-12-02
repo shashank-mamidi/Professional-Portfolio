@@ -2,8 +2,109 @@ const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
 if (menuToggle && navLinks) {
+  const setMenuExpanded = (expanded) => {
+    menuToggle.setAttribute("aria-expanded", String(expanded));
+  };
+
+  menuToggle.setAttribute("aria-controls", navLinks.id);
+  setMenuExpanded(false);
+
   menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
+    setMenuExpanded(menuToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  navLinks.addEventListener("click", (event) => {
+    if (event.target.closest("a")) {
+      const wasExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+      setMenuExpanded(false);
+      if (wasExpanded) {
+        menuToggle.focus();
+      }
+    }
+  });
+
+  menuToggle.closest("nav").addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+      setMenuExpanded(false);
+      menuToggle.focus();
+    }
+  });
+}
+
+const artifactTabList = document.querySelector("[data-artifact-tabs]");
+
+if (artifactTabList) {
+  const tabs = Array.from(artifactTabList.querySelectorAll("a"));
+  const panels = tabs.map((tab) => document.getElementById(tab.hash.slice(1)));
+
+  function selectArtifact(index) {
+    tabs.forEach((tab, tabIndex) => {
+      const selected = tabIndex === index;
+      tab.setAttribute("aria-selected", String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      panels[tabIndex].hidden = !selected;
+    });
+  }
+
+  function selectLinkedArtifact() {
+    const index = tabs.findIndex((tab) => tab.hash === window.location.hash);
+    if (index >= 0) {
+      selectArtifact(index);
+    }
+  }
+
+  artifactTabList.setAttribute("role", "tablist");
+  tabs.forEach((tab, index) => {
+    const panel = panels[index];
+    tab.setAttribute("role", "tab");
+    tab.setAttribute("aria-controls", panel.id);
+    panel.setAttribute("role", "tabpanel");
+    panel.setAttribute("aria-labelledby", tab.id);
+    panel.tabIndex = 0;
+  });
+
+  selectArtifact(0);
+  selectLinkedArtifact();
+  window.addEventListener("hashchange", selectLinkedArtifact);
+
+  artifactTabList.addEventListener("click", (event) => {
+    const index = tabs.indexOf(event.target.closest("a"));
+    if (index >= 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+      event.preventDefault();
+      selectArtifact(index);
+    }
+  });
+
+  artifactTabList.addEventListener("keydown", (event) => {
+    const index = tabs.indexOf(event.target);
+    if (index < 0) {
+      return;
+    }
+
+    let nextIndex;
+    switch (event.key) {
+      case "ArrowLeft":
+        nextIndex = (index - 1 + tabs.length) % tabs.length;
+        break;
+      case "ArrowRight":
+        nextIndex = (index + 1) % tabs.length;
+        break;
+      case "Home":
+        nextIndex = 0;
+        break;
+      case "End":
+        nextIndex = tabs.length - 1;
+        break;
+      case " ":
+        nextIndex = index;
+        break;
+      default:
+        return;
+    }
+
+    event.preventDefault();
+    selectArtifact(nextIndex);
+    tabs[nextIndex].focus();
   });
 }
 

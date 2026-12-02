@@ -6,121 +6,147 @@
 
   <title>Shashank Sagar Mamidi | Senior Analog Design Engineer</title>
 
-  <meta 
-    name="description" 
-    content="Portfolio of Shashank Sagar Mamidi, Senior Analog Design Engineer specializing in analog and mixed-signal IC design."
+  <meta
+    name="description"
+    content="Analog and mixed-signal IC design portfolio of Shashank Sagar Mamidi, featuring a precision op amp, bandgap reference, and low-dropout regulator."
   />
 
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="landing.css" />
 </head>
 
-<body>
+<body class="portfolio-home">
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header">
-    <nav class="nav-container">
+    <nav class="nav-container" aria-label="Main navigation">
       <a href="index.html" class="logo">Shashank Sagar Mamidi</a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation">
         ☰
       </button>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="index.html#about">About</a></li>
-        <li><a href="index.html#expertise">Expertise</a></li>
-        <li><a href="index.html#projects">Projects</a></li>
-        <li><a href="artifacts.html">Artifacts</a></li>
-        <li><a href="index.html#tools">Tools</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#artifacts">Artifacts</a></li>
+        <li><a class="contact-link" href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
 
     <!-- Hero -->
     <section class="hero">
       <div class="hero-content">
-        <p class="intro-label">Professional Portfolio</p>
-
-        <h1>Shashank Sagar Mamidi</h1>
-
-        <h2>Senior Analog Design Engineer | Analog & Mixed-Signal IC Design</h2>
+        <p class="hero-role">Senior Analog Design Engineer</p>
+        <h1>Analog IC design,<br /> from schematic to silicon.</h1>
 
         <p class="hero-description">
-          I design, analyze, and optimize high-performance analog and mixed-signal integrated circuits,
-          with a focus on transistor-level implementation, layout-aware design, robust verification,
-          silicon validation, and production-quality circuit development.
+          Transistor-level design, post-layout verification, and silicon characterization.
         </p>
 
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Work</a>
-          <a href="artifacts.html" class="btn btn-outline">View Artifacts</a>
-        </div>
+        <a class="hero-link" href="#projects">Explore selected work</a>
       </div>
 
-      <div class="hero-panel">
-        <p class="panel-title">Core Specialization</p>
+      <figure class="hero-figure">
+        <img
+          src="assets/schematic-to-silicon.jpg"
+          alt="Concept illustration of a circuit schematic, a silicon die, and a benchtop oscilloscope."
+          width="1800"
+          height="489"
+          fetchpriority="high"
+        />
+        <figcaption>
+          <span>Schematic design</span>
+          <span>Physical layout</span>
+          <span>Bench characterization</span>
+        </figcaption>
+      </figure>
+    </section>
 
-        <div class="chip-grid">
-          <span>Analog IC Design</span>
-          <span>Mixed-Signal Circuits</span>
-          <span>Transistor-Level Design</span>
-          <span>Post-Layout Verification</span>
-          <span>PVT Analysis</span>
-          <span>Silicon Bring-Up</span>
-        </div>
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Selected Circuit Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card project-amplifier">
+          <h3>Precision Op Amp</h3>
+
+          <p>
+            Balanced gain-bandwidth, phase margin, and power in a design targeting low offset
+            and stable operation across process and temperature.
+          </p>
+
+          <details>
+            <summary>Design and verification</summary>
+            <ul>
+              <li>Optimized output swing alongside gain-bandwidth, phase margin, and power.</li>
+              <li>Ran DC, AC, transient, noise, and stability simulations.</li>
+              <li>Used PVT and Monte Carlo analysis and reviewed layout for matching and parasitics.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="project-card project-reference">
+          <h3>Bandgap Reference</h3>
+
+          <p>
+            Developed a voltage reference and bias network for operation across supply and
+            temperature variation.
+          </p>
+
+          <details>
+            <summary>Design and verification</summary>
+            <ul>
+              <li>Optimized temperature coefficient and startup behavior.</li>
+              <li>Analyzed PSRR, line regulation, load sensitivity, and noise.</li>
+              <li>Checked mismatch with Monte Carlo simulations and refined the design with layout constraints in mind.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="project-card project-regulator">
+          <h3>Low-Dropout Regulator</h3>
+
+          <p>
+            Designed for stable output regulation and low quiescent current across load conditions.
+          </p>
+
+          <details>
+            <summary>Design and verification</summary>
+            <ul>
+              <li>Verified loop stability across load-current and capacitor ranges.</li>
+              <li>Analyzed dropout, PSRR, transient response, and current consumption.</li>
+              <li>Ran post-layout extracted simulations and supported silicon characterization and debug.</li>
+            </ul>
+          </details>
+        </article>
+
       </div>
     </section>
 
-    <!-- About -->
     <section id="about" class="section">
       <div class="section-header">
-        <p class="section-label">About</p>
         <h2>About Me</h2>
       </div>
 
-      <div class="about-layout">
-        <div class="about-text">
-          <p>
-            I am a Senior Analog Design Engineer with experience across the full analog and mixed-signal
-            IC design lifecycle. My work involves translating system-level requirements into reliable
-            transistor-level circuit solutions that meet demanding targets for performance, power,
-            area, reliability, and manufacturability.
-          </p>
-
-          <p>
-            My technical background includes circuit architecture, schematic design, simulation,
-            PVT and Monte Carlo verification, layout collaboration, post-layout extraction analysis,
-            silicon bring-up, bench characterization, and simulation-to-silicon correlation.
-          </p>
-
-          <p>
-            I enjoy solving complex circuit design challenges and optimizing designs for real-world
-            silicon behavior. My approach combines strong analog fundamentals, disciplined simulation
-            methodology, layout awareness, and cross-functional collaboration.
-          </p>
-        </div>
-
-        <div class="summary-card">
-          <h3>Professional Focus</h3>
-          <p>
-            Designing robust analog and mixed-signal circuits from concept to silicon.
-          </p>
-
-          <ul>
-            <li>Architecture definition</li>
-            <li>Transistor-level implementation</li>
-            <li>Layout-aware optimization</li>
-            <li>Silicon characterization</li>
-          </ul>
-        </div>
-      </div>
+      <p class="about-text">
+        I translate system requirements into transistor-level designs and work with layout
+        teams to address matching, routing, and parasitics. I use PVT and Monte Carlo
+        analysis to verify robustness and compare bench measurements with simulations
+        during silicon characterization.
+      </p>
     </section>
 
     <!-- Expertise -->
     <section id="expertise" class="section">
       <div class="section-header">
-        <p class="section-label">Expertise</p>
         <h2>Technical Expertise</h2>
       </div>
 
@@ -177,79 +203,9 @@
       </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="section">
-      <div class="section-header">
-        <p class="section-label">Selected Work</p>
-        <h2>Project Highlights</h2>
-      </div>
-
-      <div class="projects-grid">
-
-        <article class="project-card">
-          <div class="project-top">
-            <h3>Precision Operational Amplifier Design</h3>
-            <span>Analog IC</span>
-          </div>
-
-          <p>
-            Designed and optimized a precision operational amplifier targeting high gain, stable
-            frequency response, low offset, and robust performance across process and temperature.
-          </p>
-
-          <ul>
-            <li>Performed DC, AC, transient, noise, and stability simulations.</li>
-            <li>Optimized gain-bandwidth, phase margin, power, and output swing.</li>
-            <li>Verified robustness using PVT and Monte Carlo analysis.</li>
-            <li>Supported layout review for matching and parasitic control.</li>
-          </ul>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <h3>Bandgap Reference & Bias Network</h3>
-            <span>Reference</span>
-          </div>
-
-          <p>
-            Developed a stable voltage reference and biasing solution for analog and mixed-signal
-            subsystems requiring reliable operation across supply and temperature variation.
-          </p>
-
-          <ul>
-            <li>Optimized temperature coefficient and startup behavior.</li>
-            <li>Analyzed PSRR, line regulation, load sensitivity, and noise.</li>
-            <li>Performed mismatch and Monte Carlo verification.</li>
-            <li>Improved robustness through layout-aware design practices.</li>
-          </ul>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <h3>Low-Dropout Regulator Design</h3>
-            <span>Power</span>
-          </div>
-
-          <p>
-            Designed an LDO regulator block focused on stable output regulation, strong transient
-            response, low quiescent current, and reliable operation across load conditions.
-          </p>
-
-          <ul>
-            <li>Verified loop stability across load current and capacitor ranges.</li>
-            <li>Analyzed dropout, PSRR, transient response, and current consumption.</li>
-            <li>Completed post-layout extracted simulations.</li>
-            <li>Supported silicon characterization and debug activity.</li>
-          </ul>
-        </article>
-
-      </div>
-    </section>
-
     <!-- Tools -->
     <section id="tools" class="section">
       <div class="section-header">
-        <p class="section-label">Tools & Skills</p>
         <h2>Design Environment</h2>
       </div>
 
@@ -267,10 +223,2525 @@
       </div>
     </section>
 
+    <section id="artifacts" class="section">
+      <div class="section-header">
+        <h2>Artifacts</h2>
+      </div>
+
+      <div class="artifact-tabs" data-artifact-tabs aria-label="Portfolio artifacts">
+        <a id="tab-ai-ml-hardware" href="#artifact-ai-ml-hardware">AI/ML Hardware</a>
+        <a id="tab-ml-vs-dl" href="#artifact-ml-vs-dl">ML vs. Deep Learning</a>
+        <a id="tab-hardware-neural-networks" href="#artifact-hardware-neural-networks">Neural Network Control</a>
+        <a id="tab-ai-ml-uncertainty" href="#artifact-ai-ml-uncertainty">AI/ML Uncertainty</a>
+        <a id="tab-ai-ethics" href="#artifact-ai-ethics">AI Ethics</a>
+      </div>
+
+      <article class="artifact-panel" id="artifact-ai-ml-hardware">
+        <div class="artifact-panel-intro">
+          <h3>Evolution of AI/ML with Hardware</h3>
+          <p>A technical artifact explaining how artificial intelligence and machine learning have evolved alongside hardware innovation, from general-purpose computing to GPUs, AI accelerators, edge AI platforms, advanced packaging, and silicon-level optimization.</p>
+          <details class="artifact-reading">
+            <summary>Read full artifact</summary>
+          <!-- Objective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Objective</p>
+
+              <h3>Purpose of the Artifact</h3>
+
+              <p>
+                The purpose of this artifact is to show that the growth of AI and machine learning has not
+                happened through software alone. Hardware has been a major driver in making modern AI systems
+                practical, scalable, and deployable.
+              </p>
+
+              <p>
+                I created this artifact to connect AI/ML concepts with the hardware technologies that support
+                them, including CPUs, GPUs, AI accelerators, high-bandwidth memory, advanced packaging,
+                edge computing platforms, and mixed-signal support circuits.
+              </p>
+
+              <p>
+                This topic is especially relevant to my background as a Senior Analog Design Engineer because
+                AI hardware systems still depend on strong analog and mixed-signal foundations such as power
+                management, sensing, data conversion, clocking, high-speed interfaces, and silicon reliability.
+              </p>
+            </div>
+          </section>
+
+          <!-- Overview -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Overview</p>
+
+              <h3>Why Hardware Matters in AI/ML</h3>
+
+              <p>
+                The development of AI and machine learning has not been dependent on algorithms alone.
+                Hardware evolution has been critical in enabling the practicality, scalability, and deployment
+                of modern AI and ML applications. As workloads became larger and more data-intensive, the need
+                for faster and more specialized compute architectures became increasingly important.
+              </p>
+
+              <p>
+                Machine learning workloads were originally computed on CPU platforms. As workloads became
+                larger and more complex, GPUs became the preferred compute platform because they provided
+                the parallel processing needed for deep learning. Today, AI workloads increasingly rely on
+                customized accelerators, tensor processing units, neural processing units, high-bandwidth
+                memory, advanced packaging, and silicon optimized for edge AI.
+              </p>
+
+              <p>
+                AI/ML systems are fundamentally limited by the physical resources available to compute, store,
+                move, and process data. While algorithms define what the model does, hardware determines how
+                efficiently and reliably that model can be trained and deployed.
+              </p>
+
+              <p>
+                This artifact illustrates the relationship between algorithm development and semiconductor
+                innovation, especially in hardware architecture, memory bandwidth, energy efficiency, packaging,
+                and silicon design constraints.
+              </p>
+            </div>
+          </section>
+
+          <!-- Timeline -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Evolution Timeline</p>
+              <h3>From General Compute to AI-Optimized Silicon</h3>
+            </div>
+
+            <div class="artifact-timeline">
+
+              <article class="timeline-card year-timeline-card">
+                <span>1950s</span>
+                <div>
+                  <h4>Foundations of Artificial Intelligence</h4>
+                  <p>
+                    Early AI research began with symbolic reasoning, logic-based systems, and foundational
+                    theories of machine intelligence. Hardware at this stage relied on large general-purpose
+                    computers with limited processing capability compared to modern systems.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>1980s</span>
+                <div>
+                  <h4>Early Neural Networks and CPU-Based Learning</h4>
+                  <p>
+                    Neural network research gained momentum with backpropagation and early machine learning
+                    techniques. Most computation was performed on CPUs, which provided flexibility but had
+                    limited parallelism for large-scale learning.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>1990s</span>
+                <div>
+                  <h4>Machine Learning Becomes Practical</h4>
+                  <p>
+                    Statistical learning methods such as support vector machines, decision trees, and ensemble
+                    models became widely used. General-purpose processors were sufficient for many workloads,
+                    but the demand for larger datasets and faster computation continued to increase.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>2006</span>
+                <div>
+                  <h4>Deep Learning Re-Emerges</h4>
+                  <p>
+                    Deep learning gained renewed attention as improved training methods enabled deeper neural
+                    networks. This increased the need for higher compute throughput and more efficient hardware
+                    acceleration.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>2012</span>
+                <div>
+                  <h4>GPU Acceleration Breakthrough</h4>
+                  <p>
+                    The success of AlexNet in the ImageNet competition demonstrated the power of deep neural
+                    networks trained on GPUs. This marked a major turning point where GPUs became central to
+                    modern AI training and large-scale deep learning.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>2016</span>
+                <div>
+                  <h4>Dedicated AI Accelerators</h4>
+                  <p>
+                    Specialized AI hardware such as tensor processing units and neural processing accelerators
+                    gained importance. These architectures improved performance per watt by optimizing hardware
+                    for matrix multiplication, tensor operations, and neural network workloads.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>2018</span>
+                <div>
+                  <h4>Edge AI and On-Device Inference</h4>
+                  <p>
+                    AI inference expanded into mobile, embedded, automotive, industrial, and IoT systems.
+                    This created demand for low-power accelerators, efficient memory usage, quantized models,
+                    and tightly integrated sensor-to-compute hardware.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>2020s</span>
+                <div>
+                  <h4>AI-Optimized Silicon and Advanced Packaging</h4>
+                  <p>
+                    Modern AI hardware increasingly depends on high-bandwidth memory, chiplets, 2.5D and 3D
+                    integration, advanced interconnects, thermal-aware design, and hardware-software
+                    co-optimization to support large-scale AI models.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>Future</span>
+                <div>
+                  <h4>Memory-Centric and Application-Specific AI Hardware</h4>
+                  <p>
+                    Future AI systems are expected to rely more heavily on near-memory compute, in-memory
+                    compute, domain-specific accelerators, analog and mixed-signal support circuits, and
+                    heterogeneous integration to improve energy efficiency and scalability.
+                  </p>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Process -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Process</p>
+
+              <h3>Process Used to Develop the Artifact</h3>
+
+              <p>
+                I developed this artifact by first identifying the major stages in the evolution of AI/ML
+                hardware, starting from CPU-based computing and moving toward GPUs, AI accelerators, edge AI,
+                and advanced packaging. I then organized the content into a timeline so the progression would
+                be easy to follow.
+              </p>
+
+              <p>
+                After building the timeline, I added sections explaining the main hardware drivers behind AI/ML
+                performance, including parallel compute, memory bandwidth, power efficiency, specialized
+                accelerators, advanced packaging, and edge integration.
+              </p>
+
+              <p>
+                I also customized the artifact by adding an analog and mixed-signal design perspective. This
+                helped connect the topic directly to my professional background and showed how AI hardware
+                still depends on circuits such as power management blocks, data converters, clocking circuits,
+                references, interfaces, and sensor front ends.
+              </p>
+            </div>
+          </section>
+
+          <!-- Hardware Drivers -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Hardware Drivers</p>
+              <h3>Key Hardware Enablers for AI/ML</h3>
+            </div>
+
+            <div class="artifact-grid-3">
+
+              <article class="artifact-info-card">
+                <h4>Parallel Compute</h4>
+                <p>
+                  AI workloads depend heavily on matrix and tensor operations. Parallel compute engines enable
+                  high-throughput execution for training and inference.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Memory Bandwidth</h4>
+                <p>
+                  Data movement is often a major bottleneck. High-bandwidth memory, efficient caches, and
+                  optimized memory hierarchy are critical for AI performance.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Power Efficiency</h4>
+                <p>
+                  AI systems require significant computation. Energy-efficient silicon is essential for scaling
+                  AI from data centers to edge and battery-powered platforms.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Specialized Accelerators</h4>
+                <p>
+                  Custom AI accelerators improve performance per watt by tailoring hardware datapaths to neural
+                  network operations.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Advanced Packaging</h4>
+                <p>
+                  Chiplets, interposers, and 3D integration help overcome scaling limits by improving bandwidth,
+                  integration density, and system-level performance.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Edge Integration</h4>
+                <p>
+                  Edge AI requires efficient sensing, analog front ends, power management, and local compute to
+                  reduce latency and dependence on cloud processing.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Analog Perspective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Analog Design Perspective</p>
+
+              <h3>Relevance to Analog and Mixed-Signal IC Design</h3>
+
+              <p>
+                Although AI/ML is often discussed in terms of digital compute, analog and mixed-signal design
+                remain deeply important to AI hardware systems. Real-world AI systems rely on precise sensing,
+                robust power delivery, high-speed interfaces, clocking, signal integrity, voltage regulation,
+                data conversion, and low-noise analog front ends.
+              </p>
+
+              <p>
+                As AI workloads move closer to sensors and edge devices, the boundary between compute, memory,
+                sensing, and analog interfaces becomes more important. Efficient hardware requires not only
+                digital acceleration, but also carefully designed analog and mixed-signal building blocks that
+                support reliability, precision, low power, and manufacturability.
+              </p>
+
+              <div class="analog-points">
+                <div>
+                  <h4>Power Management</h4>
+                  <p>
+                    AI accelerators require stable, efficient power delivery with strong transient response
+                    and low noise sensitivity.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Data Conversion</h4>
+                  <p>
+                    Sensor-driven AI systems rely on ADCs, DACs, references, and signal-conditioning blocks
+                    to convert physical-world signals into usable digital data.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Clocking and Interfaces</h4>
+                  <p>
+                    High-performance AI systems depend on robust timing, low-jitter clocks, and reliable
+                    high-speed interfaces.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Edge AI Systems</h4>
+                  <p>
+                    Low-power analog and mixed-signal circuits are essential for always-on sensing, embedded
+                    inference, and battery-powered AI devices.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Tools Used -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Tools Used</p>
+              <h3>Tools Used</h3>
+            </div>
+
+            <div class="simple-tools-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>ChatGPT</span>
+            </div>
+          </section>
+
+          <!-- Value Proposition -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Value Proposition</p>
+
+              <h3>Value of This Artifact</h3>
+
+              <p>
+                This artifact is valuable because it shows the relationship between AI/ML progress and hardware
+                capability. It explains that modern AI is not only a software achievement, but also a hardware
+                achievement made possible by advances in compute architecture, memory systems, accelerators,
+                power efficiency, and semiconductor integration.
+              </p>
+
+              <p>
+                The artifact also demonstrates my ability to connect a broad technology trend to my own field
+                of expertise. As an analog and mixed-signal design engineer, I understand that AI hardware
+                systems depend on much more than digital compute. They also require reliable power delivery,
+                sensing, clocking, data conversion, interfaces, and silicon validation.
+              </p>
+
+              <p>
+                By presenting the topic as a timeline and connecting it to hardware drivers, this artifact can
+                also help others understand how AI/ML systems evolved and why future AI development will require
+                continued innovation across both software and hardware.
+              </p>
+            </div>
+          </section>
+
+          <!-- Reflection -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Reflection</p>
+
+              <h3>Reflection</h3>
+
+              <p>
+                Working on the <strong>“Evolution of AI/ML with Hardware”</strong> artifact helped me see AI/ML
+                from a broader engineering perspective. I realized that the growth of AI is not just about
+                better algorithms, but also about the hardware needed to make those algorithms useful in the
+                real world.
+              </p>
+
+              <p>
+                This artifact felt especially relevant to me because it connects directly to semiconductor
+                design. Topics like power efficiency, memory bandwidth, edge AI, data conversion, and reliable
+                silicon operation all relate to the kind of hardware challenges that matter in analog and
+                mixed-signal design.
+              </p>
+            </div>
+          </section>
+
+          <!-- Key Takeaways -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Summary</p>
+              <h3>Key Takeaways</h3>
+            </div>
+
+            <div class="takeaways-card">
+              <ul>
+                <li>
+                  AI/ML progress is closely tied to hardware capability, especially compute throughput,
+                  memory bandwidth, and energy efficiency.
+                </li>
+
+                <li>
+                  GPUs enabled the deep learning revolution by providing scalable parallel computation.
+                </li>
+
+                <li>
+                  Dedicated AI accelerators improved performance per watt by optimizing hardware for neural
+                  network operations.
+                </li>
+
+                <li>
+                  Memory movement, power delivery, thermal limits, and packaging are now central challenges
+                  in AI hardware development.
+                </li>
+
+                <li>
+                  Analog and mixed-signal IC design remains essential in AI systems through sensing, data
+                  conversion, regulation, clocking, and interface circuits.
+                </li>
+
+                <li>
+                  The future of AI hardware will depend on system-level co-optimization across algorithms,
+                  architecture, silicon, packaging, power, and real-world deployment constraints.
+                </li>
+              </ul>
+            </div>
+          </section>
+
+        
+          </details>
+        </div>
+      </article>
+
+      <article class="artifact-panel" id="artifact-ml-vs-dl">
+        <div class="artifact-panel-intro">
+          <h3>Comparative Analysis: Machine Learning vs Deep Learning</h3>
+          <p>A focused comparison of machine learning and deep learning, highlighting how both approaches differ in data requirements, model complexity, feature engineering, compute needs, interpretability, and practical hardware impact.</p>
+          <details class="artifact-reading">
+            <summary>Read full artifact</summary>
+          <!-- Objective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Objective</p>
+
+              <h3>Purpose of the Artifact</h3>
+
+              <p>
+                The purpose of this artifact is to clearly compare machine learning and deep learning in a
+                practical and easy-to-understand way. While deep learning is part of machine learning, the two
+                approaches differ in how they use data, how they learn patterns, how much computing power they
+                require, and where they are most useful.
+              </p>
+
+              <p>
+                This artifact also connects the comparison to hardware considerations. As AI systems become
+                larger and more complex, the difference between machine learning and deep learning becomes
+                important for understanding compute demand, memory bandwidth, power efficiency, and deployment
+                constraints.
+              </p>
+            </div>
+          </section>
+
+          <!-- Concept Overview -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Concept Overview</p>
+              <h3>Machine Learning and Deep Learning</h3>
+            </div>
+
+            <div class="artifact-grid-3 two-column-grid">
+
+              <article class="artifact-info-card">
+                <h4>Machine Learning</h4>
+                <p>
+                  Machine learning is a branch of artificial intelligence where algorithms learn patterns
+                  from data and use those patterns to make predictions or decisions. Traditional machine
+                  learning often works well with structured data and usually depends on human-guided feature
+                  selection.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Deep Learning</h4>
+                <p>
+                  Deep learning is a specialized subset of machine learning that uses multi-layer neural
+                  networks to learn complex patterns. It is especially useful for images, speech, natural
+                  language, sensor data, and other high-dimensional problems.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Comparison Table -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Comparative Analysis</p>
+              <h3>Machine Learning vs Deep Learning</h3>
+            </div>
+
+            <div class="comparison-table-wrapper">
+              <table class="comparison-table">
+                <thead>
+                  <tr>
+                    <th>Criteria</th>
+                    <th>Machine Learning</th>
+                    <th>Deep Learning</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>Definition</td>
+                    <td>
+                      A broader AI approach where algorithms learn patterns from data to make predictions
+                      or decisions.
+                    </td>
+                    <td>
+                      A subset of machine learning that uses deep neural networks with multiple layers.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Data Requirements</td>
+                    <td>
+                      Can perform well with smaller or medium-sized datasets when good features are available.
+                    </td>
+                    <td>
+                      Usually requires large datasets to learn effectively and generalize well.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Feature Engineering</td>
+                    <td>
+                      Often requires manual feature selection or feature engineering using domain knowledge.
+                    </td>
+                    <td>
+                      Learns features automatically through layers of the neural network.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Compute Needs</td>
+                    <td>
+                      Typically less compute-intensive and can often run efficiently on CPUs.
+                    </td>
+                    <td>
+                      Requires more compute power and often depends on GPUs, TPUs, NPUs, or custom accelerators.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Interpretability</td>
+                    <td>
+                      Often easier to interpret, especially with models like decision trees, regression,
+                      or simpler classifiers.
+                    </td>
+                    <td>
+                      Often harder to interpret because of complex learned representations across many layers.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Best Use Cases</td>
+                    <td>
+                      Tabular data, forecasting, classification, anomaly detection, and structured datasets.
+                    </td>
+                    <td>
+                      Computer vision, speech recognition, natural language processing, autonomous systems,
+                      and large-scale pattern recognition.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Hardware Impact</td>
+                    <td>
+                      Can often be deployed on general-purpose processors with moderate compute needs.
+                    </td>
+                    <td>
+                      Drives demand for parallel compute, memory bandwidth, power efficiency, and specialized AI silicon.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Process -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Process</p>
+
+              <h3>Process Used to Develop the Artifact</h3>
+
+              <p>
+                I developed this artifact by identifying the most important differences between machine
+                learning and deep learning, then organizing them into a clear comparison table. I focused on
+                criteria that are useful for both technical understanding and practical decision-making,
+                including data size, feature engineering, compute needs, interpretability, and use cases.
+              </p>
+
+              <p>
+                I also added a hardware perspective because deep learning has had a major influence on modern
+                compute platforms. GPUs, AI accelerators, memory systems, and power-efficient edge devices
+                are all closely connected to the growth of deep learning workloads.
+              </p>
+            </div>
+          </section>
+
+          <!-- Hardware Perspective -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Hardware Perspective</p>
+              <h3>Why the Difference Matters for Hardware</h3>
+            </div>
+
+            <div class="artifact-grid-3">
+
+              <article class="artifact-info-card">
+                <h4>Compute Demand</h4>
+                <p>
+                  Traditional machine learning can often run on CPUs, while deep learning typically requires
+                  high-throughput parallel hardware for training and large-scale inference.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Memory Bandwidth</h4>
+                <p>
+                  Deep learning workloads require frequent movement of weights, activations, and intermediate
+                  data, making memory bandwidth a major design consideration.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Power Efficiency</h4>
+                <p>
+                  As deep learning moves into edge devices, hardware must support inference with low power,
+                  predictable latency, and efficient integration with sensors and mixed-signal systems.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Tools Used -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Tools Used</p>
+              <h3>Tools Used</h3>
+            </div>
+
+            <div class="simple-tools-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>ChatGPT</span>
+            </div>
+          </section>
+
+          <!-- Value Proposition -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Value Proposition</p>
+
+              <h3>Value of This Artifact</h3>
+
+              <p>
+                This artifact is valuable because it explains the difference between machine learning and
+                deep learning in a structured and practical way. It helps show that model selection depends
+                not only on accuracy, but also on data availability, compute resources, interpretability,
+                power constraints, and deployment environment.
+              </p>
+
+              <p>
+                The artifact also connects AI/ML concepts to hardware design, which is especially relevant
+                to semiconductor engineering. Understanding these differences helps explain why modern AI
+                systems require specialized hardware, efficient memory movement, and careful power management.
+              </p>
+            </div>
+          </section>
+
+          <!-- Reflection -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Reflection</p>
+
+              <h3>Reflection</h3>
+
+              <p>
+                Working on the <strong>“Comparative Analysis: Machine Learning vs Deep Learning”</strong>
+                artifact helped me understand the differences between the two in a more practical way. I
+                realized that it is not just about which model is more advanced, but also about the amount
+                of data available, the computing power needed, and where the model will actually be used.
+              </p>
+
+              <p>
+                I also connected the topic back to my hardware background, especially how deep learning
+                depends on GPUs, accelerators, memory bandwidth, and power efficiency. That made the artifact
+                more relevant to me and helped me see how AI/ML connects directly to semiconductor design.
+              </p>
+            </div>
+          </section>
+
+          <!-- Key Takeaways -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Summary</p>
+              <h3>Key Takeaways</h3>
+            </div>
+
+            <div class="takeaways-card">
+              <ul>
+                <li>
+                  Deep learning is a subset of machine learning, but it has different requirements for data,
+                  computation, and deployment.
+                </li>
+
+                <li>
+                  Machine learning often relies on feature engineering, while deep learning can learn features
+                  automatically from raw or complex data.
+                </li>
+
+                <li>
+                  Traditional machine learning can often run efficiently on CPUs, while deep learning commonly
+                  benefits from GPUs, TPUs, NPUs, or custom accelerators.
+                </li>
+
+                <li>
+                  Deep learning has increased the importance of memory bandwidth, parallel compute, energy
+                  efficiency, and specialized silicon.
+                </li>
+
+                <li>
+                  Hardware selection depends on workload size, latency needs, power budget, and deployment
+                  environment.
+                </li>
+              </ul>
+            </div>
+          </section>
+
+        
+          </details>
+        </div>
+      </article>
+
+      <article class="artifact-panel" id="artifact-hardware-neural-networks">
+        <div class="artifact-panel-intro">
+          <h3>Neural Network-Based Gait Control for a Four-Legged Robot</h3>
+          <p>A technical artifact exploring how synaptic weights in a neural-network-inspired control system can shape the movement pattern of a four-legged robot. In this model, the synapses influence timing, coordination, phase relationships, and gait behavior across the robot’s legs.</p>
+          <details class="artifact-reading">
+            <summary>Read full artifact</summary>
+          <!-- Objective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Objective</p>
+
+              <h3>Purpose of the Artifact</h3>
+
+              <p>
+                The purpose of this artifact is to explain how a neural-network-inspired control system can
+                influence the gait of a four-legged robot. Instead of treating the robot’s walking pattern as
+                a fixed sequence, this artifact looks at gait as an output of weighted connections between
+                control nodes.
+              </p>
+
+              <p>
+                In this model, synapses represent the weighted relationships between leg-control signals.
+                By changing those weights, the robot can shift how its legs coordinate with each other,
+                producing different movement patterns such as walking, trotting, pacing, turning, or stabilizing.
+              </p>
+
+              <p>
+                This artifact connects neural network concepts to real hardware implementation. It also relates
+                to embedded systems, sensor feedback, motor control, timing circuits, power delivery, and
+                analog/mixed-signal design considerations.
+              </p>
+            </div>
+          </section>
+
+          <!-- Overview -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Overview</p>
+
+              <h3>Four-Legged Robot Gait Control</h3>
+
+              <p>
+                A four-legged robot, also called a quadruped robot, must coordinate four legs in a stable and
+                controlled way. Each leg has to move with the correct timing, direction, and force relative to
+                the other legs. If the timing is incorrect, the robot may become unstable, inefficient, or unable
+                to move smoothly.
+              </p>
+
+              <p>
+                Traditional gait control can be designed using fixed timing rules. However, neural-network-based
+                control provides a more flexible way to represent movement. In this approach, each leg can be
+                represented by a control signal, and the relationship between leg signals can be shaped by
+                synaptic weights.
+              </p>
+
+              <p>
+                The key idea is that the synapses dictate how the gait looks. Stronger or weaker connections
+                between leg-control nodes can change the timing, phase, and coordination of the robot’s movement.
+                This makes the gait an emergent behavior of the network instead of only a manually programmed
+                sequence.
+              </p>
+            </div>
+          </section>
+
+          <!-- Gait Concept -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Gait Concept</p>
+              <h3>How Synapses Influence Gait</h3>
+            </div>
+
+            <div class="artifact-grid-3">
+
+              <article class="artifact-info-card">
+                <h4>Leg Control Nodes</h4>
+                <p>
+                  Each leg can be represented by a control node: front-left, front-right, rear-left, and
+                  rear-right. These nodes generate or influence movement commands for each leg.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Synaptic Weights</h4>
+                <p>
+                  Synaptic weights define how strongly one leg-control node influences another. These weights
+                  affect timing, phase delay, movement strength, and coordination.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Gait Output</h4>
+                <p>
+                  The final gait is the visible movement pattern created by the interaction of all leg-control
+                  signals. Changing the weights changes how the robot walks.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Gait Patterns -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Movement Patterns</p>
+              <h3>Example Gaits from Synaptic Coordination</h3>
+            </div>
+
+            <div class="artifact-timeline">
+
+              <article class="timeline-card year-timeline-card">
+                <span>Walk</span>
+                <div>
+                  <h4>Sequential Leg Movement</h4>
+                  <p>
+                    A walking gait moves one leg at a time in a stable sequence. This type of gait prioritizes
+                    balance and control over speed.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>Trot</span>
+                <div>
+                  <h4>Diagonal Pair Movement</h4>
+                  <p>
+                    A trot moves diagonal leg pairs together, such as front-left with rear-right and front-right
+                    with rear-left. This gait is efficient and commonly used for faster movement.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>Pace</span>
+                <div>
+                  <h4>Same-Side Pair Movement</h4>
+                  <p>
+                    A pacing gait moves legs on the same side together. This requires careful control of balance
+                    because weight shifts differently than in a trot.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>Bound</span>
+                <div>
+                  <h4>Front and Rear Pair Movement</h4>
+                  <p>
+                    A bounding gait moves the front legs and rear legs in pairs. This gait can support fast
+                    movement but requires strong timing and power control.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>Turn</span>
+                <div>
+                  <h4>Asymmetric Leg Timing</h4>
+                  <p>
+                    Turning can be created by adjusting synaptic weights so the legs on one side move differently
+                    from the legs on the other side.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card year-timeline-card">
+                <span>Adapt</span>
+                <div>
+                  <h4>Feedback-Based Adjustment</h4>
+                  <p>
+                    Sensor feedback can adjust the network response when the robot encounters uneven ground,
+                    slip, load changes, or external disturbances.
+                  </p>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Architecture -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Control Architecture</p>
+
+              <h3>Neural Network Control Model</h3>
+
+              <p>
+                A simplified neural control architecture for a quadruped robot can include four leg-control
+                nodes, weighted synaptic connections between those nodes, sensor feedback paths, and motor
+                command outputs. Each control node contributes to the movement of one leg, while the synapses
+                define how the legs coordinate with each other.
+              </p>
+
+              <p>
+                In hardware, this type of network can be implemented using digital logic, embedded processors,
+                FPGA fabric, neural accelerators, or custom ASIC blocks. The synaptic weights can be stored in
+                memory and used during real-time control to compute the next movement command.
+              </p>
+
+              <p>
+                The control loop must operate with low latency because gait control is a real-time problem.
+                The robot needs to sense, compute, and respond quickly enough to maintain balance and produce
+                smooth motion.
+              </p>
+
+              <div class="analog-points">
+                <div>
+                  <h4>Inputs</h4>
+                  <p>
+                    Joint position, motor current, inertial measurements, foot contact, body orientation,
+                    and environmental feedback.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Neural Control</h4>
+                  <p>
+                    Weighted connections define coordination between leg-control nodes and influence the
+                    resulting gait pattern.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Outputs</h4>
+                  <p>
+                    Motor commands, timing signals, torque references, phase adjustments, and leg trajectory
+                    updates.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Feedback</h4>
+                  <p>
+                    Sensor feedback can adjust the gait in real time when the robot experiences imbalance,
+                    terrain changes, or disturbances.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Hardware Implementation -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Hardware Implementation</p>
+              <h3>How the Network Can Be Implemented in Hardware</h3>
+            </div>
+
+            <div class="artifact-grid-3">
+
+              <article class="artifact-info-card">
+                <h4>Weight Storage</h4>
+                <p>
+                  Synaptic weights can be stored in memory, registers, SRAM, nonvolatile memory, or programmable
+                  configuration blocks.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>MAC Operations</h4>
+                <p>
+                  Weighted signals can be computed using multiply-accumulate operations, where inputs are
+                  multiplied by synaptic weights and summed.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Timing Generator</h4>
+                <p>
+                  Timing logic controls the phase relationship between legs and helps generate smooth cyclic
+                  motion.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Sensor Interface</h4>
+                <p>
+                  Sensor data must be captured, conditioned, digitized, and processed so the robot can respond
+                  to its environment.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Motor Control</h4>
+                <p>
+                  The network output must be translated into motor commands that drive actuators for each leg.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Embedded Processor</h4>
+                <p>
+                  A microcontroller, FPGA, ASIC, or edge AI processor can execute the gait-control algorithm
+                  in real time.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Process -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Process</p>
+
+              <h3>Process Used to Develop the Artifact</h3>
+
+              <p>
+                I developed this artifact by starting with the physical behavior of a four-legged robot. The
+                first step was identifying that gait depends on coordination between the front-left, front-right,
+                rear-left, and rear-right legs.
+              </p>
+
+              <p>
+                I then connected that movement problem to neural network behavior. In this model, each leg is
+                represented by a control node, and the synaptic weights between nodes influence how the legs
+                move relative to one another.
+              </p>
+
+              <p>
+                Finally, I connected the neural control concept to hardware implementation. I considered how
+                weights could be stored, how weighted signals could be computed, how sensors could provide
+                feedback, and how motor commands could be generated in real time.
+              </p>
+            </div>
+          </section>
+
+          <!-- Analog and Mixed-Signal Perspective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Analog Design Perspective</p>
+
+              <h3>Relevance to Analog and Mixed-Signal IC Design</h3>
+
+              <p>
+                Although gait control can be described as a neural network problem, a real four-legged robot
+                depends heavily on analog and mixed-signal hardware. The robot must sense the physical world,
+                convert sensor data, regulate power, drive motors, and maintain reliable timing.
+              </p>
+
+              <p>
+                Analog and mixed-signal circuits are important because the robot’s control loop depends on
+                accurate measurements and stable hardware behavior. If sensor readings are noisy, power rails
+                are unstable, or timing is unreliable, the gait can become unstable.
+              </p>
+
+              <div class="analog-points">
+                <div>
+                  <h4>Power Management</h4>
+                  <p>
+                    Motor loads can change quickly, requiring stable regulators, current monitoring, and robust
+                    transient response.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Sensor Interfaces</h4>
+                  <p>
+                    IMUs, force sensors, joint sensors, and current sensors require analog front ends and
+                    signal-conditioning circuits.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Data Conversion</h4>
+                  <p>
+                    ADCs convert physical sensor signals into digital information used by the gait-control
+                    network.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Clocking and Timing</h4>
+                  <p>
+                    Reliable timing is required to coordinate leg movement, motor updates, sensor sampling,
+                    and control-loop execution.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Tools Used -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Tools Used</p>
+              <h3>Tools Used</h3>
+            </div>
+
+            <div class="simple-tools-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>ChatGPT</span>
+            </div>
+          </section>
+
+          <!-- Value Proposition -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Value Proposition</p>
+
+              <h3>Value of This Artifact</h3>
+
+              <p>
+                This artifact is valuable because it shows how neural network concepts can be connected to a
+                physical hardware system. Instead of explaining neural networks only as software models, it
+                shows how weighted connections can influence the visible behavior of a robot.
+              </p>
+
+              <p>
+                The artifact also demonstrates how hardware choices affect real-time robotic control. Gait
+                behavior depends not only on the neural control algorithm, but also on sensor accuracy, timing,
+                memory access, motor control, power delivery, and low-latency embedded computation.
+              </p>
+
+              <p>
+                This topic is especially relevant to semiconductor and mixed-signal design because real robotic
+                systems depend on analog sensing, data conversion, power management, clocking, and reliable
+                silicon operation.
+              </p>
+            </div>
+          </section>
+
+          <!-- Key Takeaways -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Summary</p>
+              <h3>Key Takeaways</h3>
+            </div>
+
+            <div class="takeaways-card">
+              <ul>
+                <li>
+                  A four-legged robot’s gait depends on coordinated timing between all four legs.
+                </li>
+
+                <li>
+                  Synaptic weights can represent the strength and timing relationship between leg-control
+                  signals.
+                </li>
+
+                <li>
+                  Changing synaptic weights can produce different gaits such as walking, trotting, pacing,
+                  turning, or adapting to terrain.
+                </li>
+
+                <li>
+                  Hardware implementation requires weight storage, computation, sensor feedback, timing logic,
+                  and motor control.
+                </li>
+
+                <li>
+                  Real-time gait control depends on low latency, stable power, accurate sensing, and reliable
+                  embedded hardware.
+                </li>
+
+                <li>
+                  Analog and mixed-signal circuits are important for sensor interfaces, power management,
+                  data conversion, timing, and motor-control support.
+                </li>
+              </ul>
+            </div>
+          </section>
+
+        
+          </details>
+        </div>
+      </article>
+
+      <article class="artifact-panel" id="artifact-ai-ml-uncertainty">
+        <div class="artifact-panel-intro">
+          <h3>From Signal Noise to Model Error: Understanding AI/ML Uncertainty</h3>
+          <p>A technical artifact exploring how noisy signals, ambiguous data, sensor limitations, analog front-end errors, data-conversion issues, model behavior, and hardware constraints can affect AI/ML decisions.</p>
+          <details class="artifact-reading">
+            <summary>Read full artifact</summary>
+          <!-- Objective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Objective</p>
+
+              <h3>Purpose of the Artifact</h3>
+
+              <p>
+                The purpose of this artifact is to examine why AI/ML systems sometimes produce uncertain,
+                incorrect, or inconsistent decisions. The term “confusion” is treated here as a technical
+                problem involving ambiguous inputs, noisy data, classification errors, model limitations,
+                and uncertainty in the final output.
+              </p>
+
+              <p>
+                This artifact follows uncertainty through the complete signal path, from a physical event
+                and sensor output to analog conditioning, data conversion, digital processing, and AI/ML
+                inference.
+              </p>
+
+              <p>
+                It also connects AI/ML reliability to mixed-signal design by examining how noise, offset,
+                distortion, limited dynamic range, quantization, sampling, and power-supply quality can
+                influence the information presented to a model.
+              </p>
+            </div>
+          </section>
+
+          <!-- Overview -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Overview</p>
+
+              <h3>What Does “Confusion” Mean in AI/ML?</h3>
+
+              <p>
+                An AI/ML system becomes confused when the available information does not clearly support
+                one decision. This can happen because two classes share similar features, the input is
+                noisy, the training data is incomplete, or the system encounters a condition that was not
+                represented during training.
+              </p>
+
+              <p>
+                Confusion can occur at different levels. The data may be unclear, the model may be unable
+                to separate two classes, or the hardware may distort the signal before it reaches the model.
+                These effects can combine and make it difficult to identify the original physical event.
+              </p>
+
+              <p>
+                A reliable AI/ML system therefore requires more than a high-performing model. It also
+                requires a reliable sensor, a carefully designed signal chain, accurate data conversion,
+                appropriate validation, and hardware that operates consistently under real-world conditions.
+              </p>
+            </div>
+          </section>
+
+          <!-- Interactive Pipeline -->
+          <section class="section pipeline-section">
+            <div class="section-header">
+              <p class="section-label">Interactive System View</p>
+
+              <h3>Complete Sensor-to-AI Decision Pipeline</h3>
+
+              <p class="section-intro">
+                Select a stage to understand how information moves through the system and where uncertainty
+                can be introduced.
+              </p>
+            </div>
+
+            <div class="pipeline-container">
+              <div
+                class="pipeline-flow"
+                role="tablist"
+                aria-label="Sensor-to-AI pipeline stages"
+              >
+
+                <button
+                  class="pipeline-step active"
+                  type="button"
+                  data-stage="physical-event"
+                  role="tab"
+                  aria-selected="true"
+                >
+                  <span class="pipeline-number">01</span>
+                  <span class="pipeline-icon">◉</span>
+                  <strong>Physical Event</strong>
+                  <small>Real-world input</small>
+                </button>
+
+                <span class="pipeline-arrow" aria-hidden="true">→</span>
+
+                <button
+                  class="pipeline-step"
+                  type="button"
+                  data-stage="sensor"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  <span class="pipeline-number">02</span>
+                  <span class="pipeline-icon">⌁</span>
+                  <strong>Sensor</strong>
+                  <small>Signal generation</small>
+                </button>
+
+                <span class="pipeline-arrow" aria-hidden="true">→</span>
+
+                <button
+                  class="pipeline-step"
+                  type="button"
+                  data-stage="afe"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  <span class="pipeline-number">03</span>
+                  <span class="pipeline-icon">∿</span>
+                  <strong>Analog Front End</strong>
+                  <small>Signal conditioning</small>
+                </button>
+
+                <span class="pipeline-arrow" aria-hidden="true">→</span>
+
+                <button
+                  class="pipeline-step"
+                  type="button"
+                  data-stage="adc"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  <span class="pipeline-number">04</span>
+                  <span class="pipeline-icon">⇄</span>
+                  <strong>ADC</strong>
+                  <small>Data conversion</small>
+                </button>
+
+                <span class="pipeline-arrow" aria-hidden="true">→</span>
+
+                <button
+                  class="pipeline-step"
+                  type="button"
+                  data-stage="processing"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  <span class="pipeline-number">05</span>
+                  <span class="pipeline-icon">⚙</span>
+                  <strong>Digital Processing</strong>
+                  <small>Feature preparation</small>
+                </button>
+
+                <span class="pipeline-arrow" aria-hidden="true">→</span>
+
+                <button
+                  class="pipeline-step"
+                  type="button"
+                  data-stage="model"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  <span class="pipeline-number">06</span>
+                  <span class="pipeline-icon">✦</span>
+                  <strong>AI/ML Model</strong>
+                  <small>Inference</small>
+                </button>
+
+                <span class="pipeline-arrow" aria-hidden="true">→</span>
+
+                <button
+                  class="pipeline-step"
+                  type="button"
+                  data-stage="decision"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  <span class="pipeline-number">07</span>
+                  <span class="pipeline-icon">✓</span>
+                  <strong>Decision</strong>
+                  <small>System output</small>
+                </button>
+
+              </div>
+
+              <div
+                class="pipeline-detail"
+                id="pipelineDetail"
+                role="tabpanel"
+              >
+                <div class="pipeline-detail-heading">
+                  <span class="detail-kicker" id="detailKicker">
+                    Stage 01
+                  </span>
+
+                  <h4 id="detailTitle">Physical Event</h4>
+                </div>
+
+                <p id="detailDescription">
+                  A real-world event produces a measurable quantity such as vibration,
+                  pressure, temperature, sound, light, or motion.
+                </p>
+
+                <div class="pipeline-detail-grid">
+                  <div>
+                    <h5>What happens here?</h5>
+                    <p id="detailFunction">
+                      The system encounters the physical condition that needs to be
+                      measured or classified.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h5>Possible uncertainty</h5>
+                    <p id="detailUncertainty">
+                      Different physical conditions may produce similar observable signals.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h5>Design focus</h5>
+                    <p id="detailFocus">
+                      Define measurable characteristics and operating conditions.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Sources of Uncertainty -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Sources of Uncertainty</p>
+
+              <h3>Where Confusion Can Enter the System</h3>
+            </div>
+
+            <div class="artifact-overview-card">
+              <p>
+                Confusion can enter an AI/ML system at almost any stage of the signal and decision path.
+                A model may appear to make a classification error, but the original cause may be a noisy
+                sensor, an inaccurate analog front end, insufficient data conversion, incomplete training
+                data, or limitations in the model itself.
+              </p>
+
+              <p>
+                Improving the model alone may not solve the problem. The complete system must be examined
+                from the physical input through the final classification decision.
+              </p>
+            </div>
+
+            <div class="artifact-timeline">
+
+              <article class="timeline-card">
+                <span>01</span>
+                <div>
+                  <h4>Ambiguous Physical Events</h4>
+                  <p>
+                    Different physical conditions may produce similar sensor outputs. For example, two
+                    machine faults may generate similar vibration patterns, making classification difficult.
+                  </p>
+                  <p>
+                    When the characteristics of two classes overlap, even a well-designed model may have
+                    difficulty separating them reliably.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>02</span>
+                <div>
+                  <h4>Sensor Noise and Environmental Variation</h4>
+                  <p>
+                    Sensors are affected by thermal noise, interference, drift, vibration, electromagnetic
+                    coupling, supply variation, and changes in the surrounding environment.
+                  </p>
+                  <p>
+                    These effects can hide important signal features or create patterns that the model
+                    incorrectly interprets as meaningful information.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>03</span>
+                <div>
+                  <h4>Sensor Calibration and Mismatch</h4>
+                  <p>
+                    Sensors of the same type may produce different outputs because of process variation,
+                    gain mismatch, offset, sensitivity differences, aging, or temperature dependence.
+                  </p>
+                  <p>
+                    If calibration is incomplete, the model may receive different representations of the
+                    same physical event and produce inconsistent predictions.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>04</span>
+                <div>
+                  <h4>Analog Front-End Limitations</h4>
+                  <p>
+                    The analog front end can introduce offset, gain error, distortion, insufficient
+                    bandwidth, clipping, or unwanted interference before the signal reaches the converter.
+                  </p>
+                  <p>
+                    Poor filtering may allow unwanted frequencies into the signal, while excessive filtering
+                    may remove features important for classification.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>05</span>
+                <div>
+                  <h4>Sampling and Aliasing</h4>
+                  <p>
+                    If a signal is sampled too slowly, higher-frequency content can appear as a lower-frequency
+                    component. This aliasing can create a misleading digital representation of the original
+                    physical signal.
+                  </p>
+                  <p>
+                    Incorrect sampling timing or an unsuitable sampling rate can cause the model to learn
+                    features that do not accurately represent the real event.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>06</span>
+                <div>
+                  <h4>Data Conversion Errors</h4>
+                  <p>
+                    ADC resolution, linearity, quantization noise, reference accuracy, and sampling behavior
+                    all influence the quality of converted data.
+                  </p>
+                  <p>
+                    If the converter cannot represent small but important signal differences, two physically
+                    different conditions may appear identical to the AI/ML system.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>07</span>
+                <div>
+                  <h4>Incomplete or Biased Training Data</h4>
+                  <p>
+                    A model can become confused when training data does not adequately represent the
+                    conditions it will encounter during deployment.
+                  </p>
+                  <p>
+                    Missing operating conditions, unbalanced classes, incorrect labels, or limited
+                    environmental variation can cause the model to learn an incomplete view of the problem.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>08</span>
+                <div>
+                  <h4>Feature Extraction Problems</h4>
+                  <p>
+                    Poorly chosen features may remove useful information, preserve irrelevant information,
+                    or make different classes appear more similar than they actually are.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>09</span>
+                <div>
+                  <h4>Model Overfitting</h4>
+                  <p>
+                    An overfit model performs well on training data but fails to generalize to new examples.
+                    It may memorize specific patterns instead of learning the underlying behavior.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>10</span>
+                <div>
+                  <h4>Out-of-Distribution Inputs</h4>
+                  <p>
+                    A model may receive an input significantly different from anything in its training data.
+                    It may still produce a confident prediction without enough information for a reliable
+                    decision.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>11</span>
+                <div>
+                  <h4>Quantization and Hardware Approximation</h4>
+                  <p>
+                    Reduced-precision arithmetic can lower power, memory usage, and computational cost.
+                    However, quantization can change the values used during inference if not properly evaluated.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>12</span>
+                <div>
+                  <h4>Power, Timing, and Thermal Effects</h4>
+                  <p>
+                    Supply variation, temperature, workload, clock frequency, timing errors, thermal drift,
+                    unstable power rails, and memory faults can affect AI/ML results during deployment.
+                  </p>
+                </div>
+              </article>
+
+            </div>
+
+            <div class="artifact-overview-card">
+              <p class="section-label">System-Level Insight</p>
+
+              <h3>Confusion Is Often a Chain Problem</h3>
+
+              <p>
+                Confusion in an AI/ML system is rarely caused by only one isolated block. Sensor noise may
+                be amplified by an analog circuit, reduced by limited ADC resolution, treated as a feature
+                during preprocessing, and then misinterpreted by the model.
+              </p>
+
+              <p>
+                System reliability therefore requires coordinated design across sensing, analog conditioning,
+                data conversion, digital processing, model development, hardware implementation, and validation.
+              </p>
+            </div>
+          </section>
+
+          <!-- Confusion Matrix -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Classification Reliability</p>
+
+              <h3>Understanding the Confusion Matrix</h3>
+            </div>
+
+            <div class="artifact-overview-card">
+              <p>
+                A confusion matrix organizes classification outcomes by comparing the actual condition with
+                the model’s prediction.
+              </p>
+
+              <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                  <thead>
+                    <tr>
+                      <th>Actual / Predicted</th>
+                      <th>Positive Prediction</th>
+                      <th>Negative Prediction</th>
+                    </tr>
+                  </thead>
+
+                  <tbody>
+                    <tr>
+                      <td>Actual Positive</td>
+                      <td>
+                        <strong>True Positive</strong><br />
+                        The model correctly identifies the positive condition.
+                      </td>
+                      <td>
+                        <strong>False Negative</strong><br />
+                        The condition is present, but the model fails to detect it.
+                      </td>
+                    </tr>
+
+                    <tr>
+                      <td>Actual Negative</td>
+                      <td>
+                        <strong>False Positive</strong><br />
+                        The model detects a condition that is not present.
+                      </td>
+                      <td>
+                        <strong>True Negative</strong><br />
+                        The model correctly identifies the absence of the condition.
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- Evaluation -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Evaluation</p>
+
+              <h3>How Classification Performance Is Measured</h3>
+            </div>
+
+            <div class="artifact-grid-3">
+
+              <article class="artifact-info-card">
+                <h4>Accuracy</h4>
+                <p>
+                  Accuracy measures the overall percentage of correct predictions. It is most useful when
+                  the classes are reasonably balanced.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Precision</h4>
+                <p>
+                  Precision measures how many positive predictions were actually correct. It is important
+                  when false alarms are costly.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Recall</h4>
+                <p>
+                  Recall measures how many actual positive cases were detected. It is important when missing
+                  a real event has serious consequences.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Mixed-Signal Perspective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Mixed-Signal Perspective</p>
+
+              <h3>How Circuit-Level Design Influences AI Reliability</h3>
+
+              <p>
+                An AI model cannot recover information that has already been corrupted or lost before
+                inference. If a sensor signal is distorted by noise, clipped by limited dynamic range,
+                or poorly represented by the ADC, the model may receive an input that does not accurately
+                represent the original physical event.
+              </p>
+
+              <p>
+                This makes the analog and mixed-signal front end an important part of AI system reliability.
+                Circuit-level decisions can directly affect the quality of the features available to the model.
+              </p>
+
+              <div class="analog-points">
+
+                <div>
+                  <h4>Signal-to-Noise Ratio</h4>
+                  <p>
+                    A higher signal-to-noise ratio makes it easier to distinguish meaningful features from
+                    unwanted variation.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Offset and Gain Error</h4>
+                  <p>
+                    Offset and gain errors can shift or scale the signal, potentially changing the features
+                    extracted by the AI/ML system.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Filtering and Bandwidth</h4>
+                  <p>
+                    Filtering can remove unwanted content, while adequate bandwidth ensures important
+                    signal information is not lost.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>ADC Resolution</h4>
+                  <p>
+                    ADC resolution affects how finely the signal is represented and how much useful information
+                    is lost through quantization.
+                  </p>
+                </div>
+
+              </div>
+            </div>
+          </section>
+
+          <!-- Reliability Improvements -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Reliability Improvements</p>
+
+              <h3>Methods for Reducing AI/ML Uncertainty</h3>
+            </div>
+
+            <div class="artifact-grid-3">
+
+              <article class="artifact-info-card">
+                <h4>Sensor Calibration</h4>
+                <p>
+                  Calibration can reduce offset, gain variation, drift, and device-to-device differences
+                  before data is supplied to the model.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Analog Filtering</h4>
+                <p>
+                  Appropriate filtering can reduce unwanted noise and prevent out-of-band signals from
+                  affecting sampled data.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Improved Data Quality</h4>
+                <p>
+                  Representative, balanced, and well-labeled training data helps the model learn meaningful
+                  patterns rather than accidental correlations.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Confidence Thresholds</h4>
+                <p>
+                  A system can flag low-confidence predictions instead of treating every model output as
+                  equally reliable.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Out-of-Distribution Detection</h4>
+                <p>
+                  The system can identify inputs that differ significantly from training data and avoid
+                  making overconfident decisions.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Hardware-in-the-Loop Testing</h4>
+                <p>
+                  Testing the model with real sensors and hardware can reveal errors that may not appear
+                  in software-only simulation.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Process -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Process</p>
+
+              <h3>Process Used to Develop the Artifact</h3>
+
+              <p>
+                I developed this artifact by starting with the idea of “confusion” in AI/ML and translating
+                it into technical concepts such as uncertainty, classification error, ambiguous data, and
+                signal degradation.
+              </p>
+
+              <p>
+                I then traced possible sources of uncertainty through a complete sensor-to-inference signal
+                chain. This included the sensor, analog front end, ADC, digital processing, model, and final
+                classification output.
+              </p>
+
+              <p>
+                Finally, I connected these sources of uncertainty to mixed-signal design considerations such
+                as noise, offset, bandwidth, dynamic range, quantization, power-supply quality, and sampling.
+              </p>
+            </div>
+          </section>
+
+          <!-- Tools Used -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Tools Used</p>
+
+              <h3>Tools Used</h3>
+            </div>
+
+            <div class="simple-tools-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>ChatGPT</span>
+            </div>
+          </section>
+
+          <!-- Value Proposition -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Value Proposition</p>
+
+              <h3>Value of This Artifact</h3>
+
+              <p>
+                This artifact shows that AI/ML reliability depends on more than the model alone. It connects
+                algorithmic performance to data quality, signal-chain design, hardware implementation, and
+                deployment conditions.
+              </p>
+
+              <p>
+                It also demonstrates my ability to relate AI/ML concepts to analog and mixed-signal design.
+                Noise, offset, filtering, data conversion, power integrity, and timing can all affect the
+                quality of information presented to a model.
+              </p>
+
+              <p>
+                By examining uncertainty from the physical signal through the final decision, this artifact
+                presents a system-level view of AI reliability and shows how circuit-level engineering can
+                contribute to better AI/ML outcomes.
+              </p>
+            </div>
+          </section>
+
+          <!-- Key Takeaways -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Summary</p>
+
+              <h3>Key Takeaways</h3>
+            </div>
+
+            <div class="takeaways-card">
+              <ul>
+                <li>
+                  AI/ML confusion can result from ambiguous data, noisy inputs, model limitations, or
+                  hardware-level errors.
+                </li>
+
+                <li>
+                  Sensor quality and analog front-end performance influence the quality of data available
+                  to the model.
+                </li>
+
+                <li>
+                  ADC resolution, sampling rate, quantization, and linearity can affect the final AI/ML decision.
+                </li>
+
+                <li>
+                  False positives and false negatives have different consequences depending on the application.
+                </li>
+
+                <li>
+                  Reliable AI requires coordinated design across sensors, analog circuits, data conversion,
+                  models, digital processing, and system validation.
+                </li>
+
+                <li>
+                  Mixed-signal design is an important contributor to reliable AI/ML systems, especially in
+                  edge and sensor-based applications.
+                </li>
+              </ul>
+            </div>
+          </section>
+
+        
+          </details>
+        </div>
+      </article>
+
+      <article class="artifact-panel" id="artifact-ai-ethics">
+        <div class="artifact-panel-intro">
+          <h3>AI Ethics: Building Responsible and Trustworthy AI Systems</h3>
+          <p>A technical artifact exploring the ethical challenges of AI/ML systems, including fairness, transparency, accountability, privacy, safety, bias, human oversight, and responsible hardware-enabled deployment.</p>
+          <details class="artifact-reading">
+            <summary>Read full artifact</summary>
+          <!-- Objective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Objective</p>
+
+              <h3>Purpose of the Artifact</h3>
+
+              <p>
+                The purpose of this artifact is to explore how AI/ML systems can be designed and used
+                responsibly. AI systems influence decisions in areas such as healthcare, finance, education,
+                transportation, employment, security, and industrial automation.
+              </p>
+
+              <p>
+                As AI systems become more capable, it is important to consider not only whether a system
+                performs accurately, but also whether it is fair, explainable, safe, private, accountable,
+                and appropriate for the people affected by its decisions.
+              </p>
+
+              <p>
+                This artifact examines AI ethics from both an algorithmic and hardware perspective. It also
+                connects ethical AI to my professional background in semiconductor and mixed-signal design,
+                where reliability, verification, safety, privacy, and responsible system behavior are important
+                engineering considerations.
+              </p>
+            </div>
+          </section>
+
+          <!-- Overview -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Overview</p>
+
+              <h3>Why AI Ethics Matters</h3>
+
+              <p>
+                AI/ML systems learn from data and use learned patterns to produce predictions, classifications,
+                recommendations, or control decisions. Because these systems can operate at large scale, an
+                error or bias in the system may affect many people or critical processes.
+              </p>
+
+              <p>
+                Ethical concerns can arise from the data used to train a model, the way the model is designed,
+                the hardware and software used for deployment, and the decisions made by organizations using
+                the system.
+              </p>
+
+              <p>
+                Responsible AI therefore requires a complete system view. Technical performance is important,
+                but it must be considered together with human impact, safety, privacy, transparency, and
+                accountability.
+              </p>
+            </div>
+          </section>
+
+          <!-- Core Principles -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Core Principles</p>
+
+              <h3>Foundations of Ethical AI</h3>
+            </div>
+
+            <div class="artifact-grid-3">
+
+              <article class="artifact-info-card">
+                <h4>Fairness</h4>
+
+                <p>
+                  AI systems should avoid unjustified discrimination and should be evaluated across
+                  different groups, conditions, and use cases.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Transparency</h4>
+
+                <p>
+                  Users and stakeholders should have a reasonable understanding of how a system works,
+                  what information it uses, and what its output means.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Accountability</h4>
+
+                <p>
+                  There should be clear responsibility for how an AI system is designed, validated,
+                  deployed, monitored, and corrected when problems occur.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Privacy</h4>
+
+                <p>
+                  Personal and sensitive data should be collected, stored, processed, and shared responsibly,
+                  with appropriate protection and user awareness.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Safety and Reliability</h4>
+
+                <p>
+                  AI systems should be tested under expected and unexpected conditions and should behave
+                  predictably when errors or abnormal inputs occur.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Human Oversight</h4>
+
+                <p>
+                  Human judgment should remain available for important decisions, especially when model
+                  confidence is low or the consequences of an error are significant.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Ethical Risk Areas -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Risk Areas</p>
+
+              <h3>Where Ethical Problems Can Enter an AI System</h3>
+            </div>
+
+            <div class="artifact-timeline">
+
+              <article class="timeline-card">
+                <span>01</span>
+
+                <div>
+                  <h4>Biased Training Data</h4>
+
+                  <p>
+                    If the training data is incomplete, unbalanced, or influenced by historical bias, the
+                    model may learn patterns that produce unfair or inaccurate results for certain groups.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>02</span>
+
+                <div>
+                  <h4>Unclear Model Decisions</h4>
+
+                  <p>
+                    Complex models may produce outputs that are difficult to explain. This can make it
+                    challenging for users to understand, challenge, or verify an important decision.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>03</span>
+
+                <div>
+                  <h4>Privacy Loss</h4>
+
+                  <p>
+                    AI systems may process personal, biometric, medical, behavioral, or location-related
+                    data. Poor data handling can expose individuals to privacy and security risks.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>04</span>
+
+                <div>
+                  <h4>Unsafe Deployment</h4>
+
+                  <p>
+                    A model that performs well in development may fail under real-world conditions such as
+                    environmental changes, unusual inputs, sensor faults, or changing operating conditions.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>05</span>
+
+                <div>
+                  <h4>Automation Without Oversight</h4>
+
+                  <p>
+                    Relying completely on automated decisions can be risky when the system has limited
+                    context or when the consequences of an incorrect decision are serious.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span>06</span>
+
+                <div>
+                  <h4>Unclear Responsibility</h4>
+
+                  <p>
+                    When an AI system produces an incorrect outcome, responsibility should not be hidden
+                    behind the technology. Design, deployment, and monitoring responsibilities should be clear.
+                  </p>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Responsible AI Lifecycle -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Lifecycle</p>
+
+              <h3>Responsible AI Across the Development Lifecycle</h3>
+            </div>
+
+            <div class="artifact-grid-3">
+
+              <article class="artifact-info-card">
+                <h4>Define the Purpose</h4>
+
+                <p>
+                  Clearly identify what problem the system is intended to solve and whether AI is appropriate
+                  for that problem.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Review the Data</h4>
+
+                <p>
+                  Examine data quality, representation, privacy, labeling, collection methods, and possible
+                  sources of bias.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Validate the Model</h4>
+
+                <p>
+                  Evaluate accuracy, fairness, robustness, confidence, failure modes, and performance across
+                  relevant conditions.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Verify the Hardware</h4>
+
+                <p>
+                  Confirm that sensors, data converters, memory, processors, power systems, and interfaces
+                  operate reliably under expected conditions.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Monitor Deployment</h4>
+
+                <p>
+                  Continue observing the system after deployment because data, environments, users, and
+                  operating conditions may change over time.
+                </p>
+              </article>
+
+              <article class="artifact-info-card">
+                <h4>Provide Correction</h4>
+
+                <p>
+                  Establish mechanisms for reporting errors, correcting harmful behavior, updating the
+                  system, and involving human decision-makers when needed.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Hardware Perspective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Hardware Perspective</p>
+
+              <h3>How Hardware Design Supports Ethical AI</h3>
+
+              <p>
+                AI ethics is often discussed in relation to algorithms and data, but hardware also affects
+                the safety, privacy, reliability, and transparency of AI systems.
+              </p>
+
+              <p>
+                A sensor may collect sensitive information, an edge processor may determine whether data
+                remains local, and a power or timing failure may affect the reliability of an AI decision.
+                Hardware design therefore contributes directly to how responsibly a system operates.
+              </p>
+
+              <div class="analog-points">
+
+                <div>
+                  <h4>Privacy at the Edge</h4>
+
+                  <p>
+                    Local processing can reduce the need to transmit sensitive sensor data to remote systems,
+                    helping limit data exposure.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Reliable Sensing</h4>
+
+                  <p>
+                    Accurate sensors and well-designed analog front ends help prevent incorrect decisions
+                    caused by noisy or distorted inputs.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Safe Power Delivery</h4>
+
+                  <p>
+                    Stable power systems support predictable behavior and reduce the possibility of
+                    hardware-induced errors during AI operation.
+                  </p>
+                </div>
+
+                <div>
+                  <h4>Hardware Verification</h4>
+
+                  <p>
+                    PVT analysis, reliability checks, fault testing, and silicon characterization help
+                    confirm that the deployed system behaves as intended.
+                  </p>
+                </div>
+
+              </div>
+            </div>
+          </section>
+
+          <!-- Analog and Mixed-Signal Perspective -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Analog Design Perspective</p>
+
+              <h3>Relevance to Analog and Mixed-Signal IC Design</h3>
+
+              <p>
+                Responsible AI depends on reliable information entering the system. Analog and mixed-signal
+                circuits are responsible for sensing, conditioning, converting, timing, and powering many
+                AI-enabled systems.
+              </p>
+
+              <p>
+                If a sensor interface introduces excessive noise, an ADC loses important information, or a
+                power-management circuit behaves unpredictably, the AI system may produce an incorrect result.
+                This means that circuit quality can influence not only performance, but also trust and safety.
+              </p>
+
+              <p>
+                As a Senior Analog Design Engineer, I see AI ethics as a system-level responsibility. Ethical
+                behavior is supported by accurate measurement, robust verification, dependable silicon, and
+                clear understanding of how hardware affects the final decision.
+              </p>
+            </div>
+          </section>
+
+          <!-- Process -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Process</p>
+
+              <h3>Process Used to Develop the Artifact</h3>
+
+              <p>
+                I developed this artifact by identifying the main principles of ethical AI and organizing
+                them around fairness, transparency, accountability, privacy, safety, and human oversight.
+              </p>
+
+              <p>
+                I then examined where ethical risks can enter an AI/ML lifecycle, including data collection,
+                model development, hardware implementation, deployment, and ongoing monitoring.
+              </p>
+
+              <p>
+                Finally, I added a semiconductor and mixed-signal perspective to show that responsible AI
+                also depends on reliable sensing, secure data handling, power management, conversion accuracy,
+                hardware verification, and dependable system operation.
+              </p>
+            </div>
+          </section>
+
+          <!-- Tools Used -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Tools Used</p>
+
+              <h3>Tools Used</h3>
+            </div>
+
+            <div class="simple-tools-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>ChatGPT</span>
+            </div>
+          </section>
+
+          <!-- Value Proposition -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Value Proposition</p>
+
+              <h3>Value of This Artifact</h3>
+
+              <p>
+                This artifact is valuable because it presents AI ethics as an engineering responsibility
+                rather than only a policy or social issue. It shows how fairness, transparency, privacy,
+                safety, and accountability must be considered throughout the AI/ML lifecycle.
+              </p>
+
+              <p>
+                The artifact also connects ethical AI to semiconductor design. Reliable sensors, accurate
+                data conversion, stable power delivery, hardware verification, and local processing can all
+                contribute to safer and more trustworthy AI systems.
+              </p>
+
+              <p>
+                By including both AI/ML and hardware perspectives, this artifact demonstrates my ability to
+                think beyond circuit-level performance and consider the broader impact of technology.
+              </p>
+            </div>
+          </section>
+
+          <!-- Reflection -->
+          <section class="section">
+            <div class="artifact-overview-card">
+              <p class="section-label">Reflection</p>
+
+              <h3>Reflection</h3>
+
+              <p>
+                Working on this artifact helped me understand that responsible AI is not only about building
+                accurate models. It is also about asking whether the system is fair, safe, explainable,
+                private, and reliable for the people who use or depend on it.
+              </p>
+
+              <p>
+                Connecting AI ethics to my mixed-signal background made the topic more meaningful to me.
+                Hardware decisions involving sensing, power, conversion, and reliability can directly affect
+                how much people trust an AI system and how safely it operates.
+              </p>
+            </div>
+          </section>
+
+          <!-- Key Takeaways -->
+          <section class="section">
+            <div class="section-header">
+              <p class="section-label">Summary</p>
+
+              <h3>Key Takeaways</h3>
+            </div>
+
+            <div class="takeaways-card">
+              <ul>
+                <li>
+                  Ethical AI should be fair, transparent, accountable, private, safe, and subject to
+                  appropriate human oversight.
+                </li>
+
+                <li>
+                  Bias can enter through training data, feature selection, model design, deployment
+                  conditions, or system operation.
+                </li>
+
+                <li>
+                  AI systems should be evaluated beyond overall accuracy, including robustness, fairness,
+                  confidence, and failure behavior.
+                </li>
+
+                <li>
+                  Hardware contributes to AI ethics through reliable sensing, privacy-preserving edge
+                  processing, power integrity, timing, and system verification.
+                </li>
+
+                <li>
+                  Responsible AI requires monitoring and correction after deployment, not only testing
+                  during development.
+                </li>
+
+                <li>
+                  Ethical considerations should be integrated into engineering decisions from system
+                  definition through silicon validation and deployment.
+                </li>
+              </ul>
+            </div>
+          </section>
+
+        
+          </details>
+        </div>
+      </article>
+    </section>
+
     <!-- Contact -->
     <section id="contact" class="section contact-section">
       <div class="section-header">
-        <p class="section-label">Contact</p>
         <h2>Let’s Connect</h2>
       </div>
 
@@ -281,15 +2752,15 @@
 
       <div class="contact-buttons">
         <a href="mailto:shashanksagar007@gmail.com">Email Me</a>
-        <a href="https://www.linkedin.com/in/shashank-sagar-mamidi-3a53a623/" target="_blank">LinkedIn</a>
-        <a href="https://github.com/shashank-mamidi" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/shashank-sagar-mamidi-3a53a623/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/shashank-mamidi" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
 
   </main>
 
   <footer>
-    <p>© 2025 Shashank Sagar Mamidi. Senior Analog Design Engineer.</p>
+    <p>Shashank Sagar Mamidi · Senior Analog Design Engineer</p>
   </footer>
 
   <script src="script.js"></script>
